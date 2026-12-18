@@ -1,0 +1,13 @@
+# data and model files: too big for GitHub
+data/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Python and notebook clutter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
